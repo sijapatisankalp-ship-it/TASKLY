@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ✅ Taskly – Personal Task Manager
 
-## Getting Started
+A simple, clean, and lightweight task management application designed to help you organize daily activities, manage priorities, and stay productive.
 
-First, run the development server:
+🌐 **Live Application:** https://taskmgr-mv8.pages.dev/
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📌 About Taskly
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Taskly is a browser-based personal task manager built to make everyday task organization easier.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+It provides a centralized workspace where users can create tasks, organize them into categories, track progress, and manage upcoming activities.
 
-## Learn More
+The goal is simple: **Stay organized. Focus on what matters. Get things done.**
 
-To learn more about Next.js, take a look at the following resources:
+## ✨ Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 📊 Dashboard
+- Overview of personal tasks.
+- Quick access to task management.
+- Organized productivity workspace.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 📝 Task Management
+- Add and manage tasks.
+- Search tasks by title.
+- Organize tasks by status and priority.
+- Track completed and pending activities.
 
-## Deploy on Vercel
+### 📅 Task Organization
+- Today – Focus on daily activities.
+- Upcoming – Keep track of future tasks.
+- Completed – Review finished tasks.
+- Categories – Organize tasks into meaningful groups.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 💾 Local Data Storage
+- Tasks and categories are saved locally in the browser.
+- No account registration required.
+- Personal task data stays on the user's device.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠️ Technology
+
+Taskly is deployed as a web application using Cloudflare Pages.
+
+The application provides a browser-based interface and local device storage.
+
+*Additional framework and implementation details can be documented from the source code.*
+
+## 🎯 Project Objectives
+
+- Make personal task management simple.
+- Improve daily productivity and organization.
+- Provide an easy-to-use task tracking interface.
+- Avoid unnecessary complexity and account requirements.
+- Offer a lightweight productivity tool accessible through a browser.
+
+## 🚀 Getting Started
+
+1. Visit [Taskly](https://taskmgr-mv8.pages.dev/).
+2. Open the Dashboard.
+3. Add your first task.
+4. Organize tasks using categories.
+5. Track daily and upcoming activities.
+6. Mark tasks as completed as you progress.
+
+## 🔮 Future Improvements
+
+Potential future enhancements:
+
+- Calendar integration.
+- Task reminders and notifications.
+- Recurring tasks.
+- Advanced productivity analytics.
+- Data export and backup.
+- Optional cloud synchronization.
+- Improved mobile experience.
+
+## 👨‍💻 Developer
+
+**Nirdip Sijapati**  
+Civil Engineering Student | IOE, Purwanchal Campus, Dharan, Nepal
+
+- 🌐 Portfolio: https://www.nirdipsijapati.com.np
+- 💼 LinkedIn: https://www.linkedin.com/in/nirdip-sijapati-043a15391/
+- 🐙 GitHub: https://github.com/sijapatisankalp-ship-it
+
+---
+
+⭐ If you find Taskly useful, feel free to share it!
+
+*Plan better. Work smarter. Stay productive.*
